@@ -1,7 +1,14 @@
 Descriptions of the development branches.
 
+Feature branches:
+
 |_.Branch|_.Description|
-|"master":http://github.com/akheron/jansson/commits/master|Development of the next feature release (currently 1.3)|
+|"master":http://github.com/akheron/jansson/commits/master|Development of the next feature release|
+|"c++-api":http://github.com/akheron/jansson/commits/c++-api|C++ API development|
+
+Maintenance branches:
+
+|_.Branch|_.Description|
 |"1.3":http://github.com/akheron/jansson/commits/1.3|Version 1.3 maintenance|
 |"1.2":http://github.com/akheron/jansson/commits/1.2|Version 1.2 maintenance (inactive)|
 |"1.1":http://github.com/akheron/jansson/commits/1.1|Version 1.1 maintenance (inactive)|
