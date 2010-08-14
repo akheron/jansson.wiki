@@ -8,7 +8,9 @@ Use these steps to make releases of Jansson:
 * Configure: @./configure@
 * Run distchek: @make VALGRIND=1 distcheck@
 * Commit: @git commit -a -m "jansson X.Y.Z"@
-* Create a tag: @git tag -s vX.Y.Z@ with comment @jansson X.Y.Z@
+* Create a tag: @git tag -s -m "jansson X.Y.Z" vX.Y.Z@
+* Make a tar.bz2 tarball: @make dist-bzip2@
+* Sign the source tarballs: @gpg --detach-sign --armor jansson-X.Y.Z.tar.gz; gpg --detach-sign --armor jansson-X.Y.Z.tar.bz2@
 * Push: @git push origin <branch> tag vX.Y.Z@ (replace @<branch>@ with @master@ or the branch name)
 
-(TODO: Make .tar.bz2, sign the source code tarballs, make documentation tarballs)
+(TODO: Make documentation tarballs)
