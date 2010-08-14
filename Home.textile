@@ -3,4 +3,4 @@ Welcome to the Jansson wiki!
 Jansson's webpage is at "http://www.digip.org/jansson/":http://www.digip.org/jansson/.
 The documentation is at "http://www.digip.org/jansson/doc/":http://www.digip.org/jansson/doc/.
 
-[[DeveloperDocumentation]]
+[[Developer Documentation]]
