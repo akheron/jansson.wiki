@@ -6,6 +6,6 @@ You are welcome to discuss the development of Jansson to "jansson-users":http://
 
 Pages:
 * [[Roadmap]] -- The future of Jansson
+* [[Branches]] -- Descriptions for the branches in the Git repository
 * [[Versioning Policy]] -- How to select a version number for a release
 * [[Releasing]] -- How to make releases of Jansson
-* [[Branches]] -- Descriptions of the branches in the Git repository
