@@ -7,6 +7,7 @@ h2. Version 1.3 (current focus of development)
 Git branch: "master":http://github.com/akheron/jansson/commits/master
 
 * Merge "janssonxx":http://github.com/elanthis/janssonxx, the C++ wrapper
+   (done in 3dd29366b8f4c6809c7e654bfc9aa0bd0070febf, it's still incomplete and docs are missing)
 * Add API required by janssonxx:
 ** @json_object_iter_at(object, key)@: return an iterator pointing to a specific key in an object
 ** @json_object_iter_set(iter, value)@: replace the value that an iterator points to
