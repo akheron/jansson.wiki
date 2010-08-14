@@ -23,13 +23,15 @@ Git branch: "1.2":http://github.com/akheron/jansson/commits/1.2
 For 1.2.1:
 
 * Approximate real number undeflow with zero in decoder
+  (done in commit bb89a5d4d377f7b6b8c0c9ce3a2698b112447d08)
 * Document limitations and RFC conformance (as discussed "here":http://groups.google.com/group/jansson-users/browse_frm/thread/5d23ab4ac6078800)
+  (done in commit c7c2edae8a6a2ba25c31d50c9f44bbbf080889da)
 * Allow @inline@ with compilers that don't support it
-  (initial implementation is in branch @fix/inline-keyword@)
+  (done in commit 29ee3832cf1cee4cfebad8e440b58877437c4615)
 * Fix reference counting on @true@, @false@ and @null@
   (done in commit f284e3c069abcdfc1145e939b0c284910c274d17)
 * Make @int32_t@ available on all systems
-  (done in commit 286823227c8c06e729dd939ec53b124c5c9afbc4, fixed a bit in commit a2a9107600da8ed0302e414fef8b9e70233e71ca)
+  (done in commit 286823227c8c06e729dd939ec53b124c5c9afbc4, fixed a bit in commit a2a9107600da8ed0302e414fef8b9e70233e71ca, autoconf 2.60 version dependency added in commit 024106bbfbd7376656876aa8bd00a333d5ada10c)
 
 For 1.2:
 
