@@ -1,10 +1,18 @@
 See [[Versioning Policy]] on how additions and changes to API can be targeted to versions.
 
-There are currently plans on 1.2, 1.3 and 2.0, but more 1.x versions may still be added in between.
+There are currently plans on 1.3 and 2.0, but more 1.x versions may still be added in between.
 
-h2. Version 1.2 (current focus of development)
+h2. Version 1.3 (current focus of development)
 
 Git branch: "master":http://github.com/akheron/jansson/commits/master
+
+* Merge "janssonxx":http://github.com/elanthis/janssonxx, the C++ wrapper
+* Add API required by janssonxx (to be defined)
+* Preserve addition order of object keys when dumping (e.g. @JSON_PRESERVER_ORDER@ encoding flag). Discussed "here":http://groups.google.com/group/jansson-users/browse_frm/thread/6a60992d60125953.
+
+h2. Version 1.2 (maintained)
+
+Git branch: "1.2":http://github.com/akheron/jansson/commits/1.2
 
 * Revise whitespace usage in encoder, implement compact output (@JSON_COMPACT@ encoding flag)
   (done in commit f236c14dc5457a41119492ebce41b8920fd31f65)
@@ -19,12 +27,7 @@ Git branch: "master":http://github.com/akheron/jansson/commits/master
 * Add functions for copying JSON values, as discussed in two last messages of "this mailing list thread":http://groups.google.com/group/jansson-users/browse_frm/thread/530f0c1ece1723f2
   (done in commit 9db34dc31a69312ec1f486e6273d1bf5c80f978d)
 * Documentation: Add chapter "What's New" that documents changes between versions (the information is already in the CHANGES file)
-* Documentation: Add section "Unicode" or similar to API reference that documents the proper usage of Unicode (e.g. normalization)
-
-h2. Version 1.3
-
-* Merge "janssonxx":http://github.com/elanthis/janssonxx, the C++ wrapper
-* Add API required by janssonxx (to be defined)
+   (done in commit b76ee75aad975849ce8a55d10c55e5090dd33d8f, tweaked in commit 78594e9bd33372673969c96e08e6fe92d53bc368) 
 
 h2. Version 2.0
 
@@ -42,6 +45,7 @@ These will probably be implemented at some point.
 * Incremental parser that doesn't require all the input available when the parsing begins, i.e. the user could feed the parser with input data as soon as it is available. This would require a major refactorization of the parser and the lexer.
 * Enhance checks for validity of @double@ values (e.g. the argument for @json_real()@ with @isnormal()@). This requires support from the stdlib or C99.
 * Support for encoding and decoding JSON texts in UTF-16 and UTF-32
+* Documentation: Add section "Unicode" or similar to API reference that documents the proper usage of Unicode (e.g. normalization)
 
 h2. Ideas
 
