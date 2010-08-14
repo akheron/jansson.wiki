@@ -3,7 +3,10 @@ See [[Versioning Policy]] on how additions and changes to API can be targeted to
 h2. Version 2.0 (in development)
 
 * Unify the usage of unsigned int/unsigned long/whatever in API
-* Change the underlying type of @JSON_INTEGER@ to long, as discussed "here":http://groups.google.com/group/jansson-users/browse_frm/thread/c5a308fa670fc275
+  (done in commit 68f2861e92e08eb5e2af51c026981bc1e990e1eb)
+* Change the underlying type of @JSON_INTEGER@ to long long or long, based on what is available (discussed "here":http://groups.google.com/group/jansson-users/browse_frm/thread/c5a308fa670fc275 and "here":http://groups.google.com/group/jansson-users/browse_thread/thread/c18e6f0ee921fddf)
+   (done in commits 014c49c28570eddeb482f8580a88d48b491d15b0, ffbab6fedd86ee1a0c7884d62fa7233ce9d745d2 and b76c69de1b26b589551879d80ae582a5a3506cc0)
+* All things that are required to stabilize the API so that it can remain backwards compatible for the distant future
 
 h2. Version 1.3 (maintained)
 
