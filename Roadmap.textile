@@ -2,15 +2,17 @@
 
 See [[Versioning Policy]] on how additions and changes to API can be targeted to versions.
 
+There are currently plans on 1.2 and 2.0, but more 1.x versions may still be added in between.
+
 h2. Version 1.2 (current focus of development)
 
 Git branch: master
 
-Done:
 * Revise whitespace usage in encoder, implement compact output (@JSON_COMPACT@ encoding flag)
+  (done in commit f236c14dc5457a41119492ebce41b8920fd31f65)
 * @JSON_ENSURE_ASCII@ encoding flag to escape all Unicode characters in encoder output
+  (done in commit 50031440a3b7ab2623e9468bd20e837250250cd9)
 
-To be done;
 * @JSON_SORT_KEYS@ encoding flag to sort objects by key when encoding
 * Documentation: Add chapter "What's New" that documents changes between versions (the information is already in the CHANGES file)
 * Documentation: Add section "Unicode" or similar to API reference that documents the proper usage of Unicode (e.g. normalization)
@@ -18,5 +20,24 @@ To be done;
 
 h2. Version 2.0
 
+This list is likely to grow.
+
 * Unify the usage of unsigned int/unsigned long/whatever in API
-* Change the underlying type of JSON_INTEGER to long, as discussed "here":http://groups.google.com/group/jansson-users/browse_frm/thread/c5a308fa670fc275
+* Change the underlying type of @JSON_INTEGER@ to long, as discussed "here":http://groups.google.com/group/jansson-users/browse_frm/thread/c5a308fa670fc275
+
+h2. Untargeted features
+
+These will probably be implemented at some point.
+
+* configure flag @--without-unicode@ that builds the library in an ASCII-only mode, i.e. everything in the API that now accepts/requires/outputs UTF-8 would accept/require/output ASCII. This could make the library smaller and probably faster for those users who do not require Unicode support.
+* Refactor and simplify the UTF-8 input layer, keep track the line where an UTF-8 decoding error occurs
+* Incremental parser that doesn't require all the input available when the parsing begins, i.e. the user could feed the parser with input data as soon as it is available. This would require a major refactorization of the parser and the lexer.
+* Enhance checks for validity of @double@ values (e.g. the argument for @json_real()@ with @isnormal()@). This requires support from the stdlib or C99.
+* Support for encoding and decoding JSON texts in UTF-16 and UTF-32
+
+h2. Ideas
+
+These should probably be implemented as separate libraries to keep the Jansson core smaller.
+
+* Support for evaluating "JSONPath":http://goessner.net/articles/JsonPath/ expressions
+* Support for validating against "JSON Schema":http://json-schema.org/
