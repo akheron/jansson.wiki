@@ -9,4 +9,6 @@ When a new release is made, the version number is increased according to the fol
 * If there are backwards compatible changes (additions to API), the minor number Y is increased, e.g. 1.0.4 -> 1.1
 * If there are backwards incompatible changes (changed or removed API), the major number X is increased, e.g. 1.2 -> 2.0
 
+This versioning scheme also dictates the development of new features and especially changes in API. There should be a considerable amount of new features when the minor version is increased so that it doesn't grow very fast. And the major version number should only be increased when there is a serious reason to make backwards incompatible changes to the library.
+
 The libtool version-info _current:revision:age_ should reflect the above policy, too. In a bugfix release, _revision_ is incremented by one (or not at all, if the fix didn't touch the library, but only documentation, for example). In a minor release, both _current_ and _age_ are incremented and _revision_ is set to zero, to reflect a backwards compatible change. In a major release, _current_ is incremented and _age_ and _revision_ are set to zero, to reflect a backwards incompatible change.
