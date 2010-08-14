@@ -7,7 +7,11 @@ h2. Version 1.3 (current focus of development)
 Git branch: "master":http://github.com/akheron/jansson/commits/master
 
 * Merge "janssonxx":http://github.com/elanthis/janssonxx, the C++ wrapper
-* Add API required by janssonxx (to be defined)
+* Add API required by janssonxx:
+** @json_object_iter_at(object, key)@: return an iterator pointing to a specific key in an object
+** @json_object_iter_set(iter, value)@: replace the value that an iterator points to
+** Custom load/dump that take callbacks to read/write data
+* Add a function to encode any JSON value (not just array or object) (decode too?)
 * Preserve addition order of object keys when dumping (e.g. @JSON_PRESERVER_ORDER@ encoding flag). Discussed "here":http://groups.google.com/group/jansson-users/browse_frm/thread/6a60992d60125953.
 
 h2. Version 1.2 (maintained)
@@ -46,6 +50,7 @@ These will probably be implemented at some point.
 * Enhance checks for validity of @double@ values (e.g. the argument for @json_real()@ with @isnormal()@). This requires support from the stdlib or C99.
 * Support for encoding and decoding JSON texts in UTF-16 and UTF-32
 * Documentation: Add section "Unicode" or similar to API reference that documents the proper usage of Unicode (e.g. normalization)
+* Make it possible to stop parsing as soon as a valid JSON text is parsed. Do not eat whitespace at the end or bail out if there's garbage after the JSON text. Good for parsing streams of multiple JSON texts.
 
 h2. Ideas
 
