@@ -14,6 +14,7 @@ Git branch: "master":http://github.com/akheron/jansson/commits/master
 ** Custom load/dump that take callbacks to read/write data
 * Add a function to encode any JSON value (not just array or object) (decode too?)
 * Preserve addition order of object keys when dumping (e.g. @JSON_PRESERVER_ORDER@ encoding flag). Discussed "here":http://groups.google.com/group/jansson-users/browse_frm/thread/6a60992d60125953.
+  (done in commit f18ef5144a77ebdbe7285711884b217b86e2c3b6)
 
 h2. Version 1.2 (maintained)
 
