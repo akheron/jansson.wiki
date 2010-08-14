@@ -3,4 +3,6 @@ Welcome to the Jansson wiki! This wiki is used for documenting the development o
 For those not interested in development, Jansson's webpage is at "http://www.digip.org/jansson/":http://www.digip.org/jansson/ and user documentation is at "http://www.digip.org/jansson/doc/":http://www.digip.org/jansson/doc/.
 
 Pages:
-[[Developer Documentation]]
+* [[Roadmap]] -- The future of Jansson
+* [[Versioning Policy]] -- How to select a version number for a release
+* [[Releasing]] -- How to make releases of Jansson
