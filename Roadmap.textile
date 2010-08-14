@@ -20,6 +20,19 @@ h2. Version 1.2 (maintained)
 
 Git branch: "1.2":http://github.com/akheron/jansson/commits/1.2
 
+For 1.2.1:
+
+* Approximate real number undeflow with zero in decoder
+* Document limitations and RFC conformance (as discussed "here":http://groups.google.com/group/jansson-users/browse_frm/thread/5d23ab4ac6078800)
+* Allow @inline@ with compilers that don't support it
+  (initial implementation is in branch @fix/inline-keyword@)
+* Fix reference counting on @true@, @false@ and @null@
+  (done in commit f284e3c069abcdfc1145e939b0c284910c274d17)
+* Make @int32_t@ available on all systems
+  (done in commit 286823227c8c06e729dd939ec53b124c5c9afbc4, fixed a bit in commit a2a9107600da8ed0302e414fef8b9e70233e71ca)
+
+For 1.2:
+
 * Revise whitespace usage in encoder, implement compact output (@JSON_COMPACT@ encoding flag)
   (done in commit f236c14dc5457a41119492ebce41b8920fd31f65)
 * @JSON_ENSURE_ASCII@ encoding flag to escape all Unicode characters in encoder output
