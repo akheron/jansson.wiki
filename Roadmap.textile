@@ -1,0 +1,22 @@
+(This is still incomplete)
+
+See [[Versioning Policy]] on how additions and changes to API can be targeted to versions.
+
+h2. Version 1.2 (current focus of development)
+
+Git branch: master
+
+Done:
+* Revise whitespace usage in encoder, implement compact output (@JSON_COMPACT@ encoding flag)
+* @JSON_ENSURE_ASCII@ encoding flag to escape all Unicode characters in encoder output
+
+To be done;
+* @JSON_SORT_KEYS@ encoding flag to sort objects by key when encoding
+* Documentation: Add chapter "What's New" that documents changes between versions (the information is already in the CHANGES file)
+* Documentation: Add section "Unicode" or similar to API reference that documents the proper usage of Unicode (e.g. normalization)
+* Add functions @json_copy@, @json_deep_copy@, as discussed in two last messages of "this mailing list thread":http://groups.google.com/group/jansson-users/browse_frm/thread/530f0c1ece1723f2
+
+h2. Version 2.0
+
+* Unify the usage of unsigned int/unsigned long/whatever in API
+* Change the underlying type of JSON_INTEGER to long, as discussed "here":http://groups.google.com/group/jansson-users/browse_frm/thread/c5a308fa670fc275
