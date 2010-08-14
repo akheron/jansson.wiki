@@ -14,10 +14,13 @@ Git branch: master
   (done in commit 50031440a3b7ab2623e9468bd20e837250250cd9)
 * @JSON_SORT_KEYS@ encoding flag to sort objects by key when encoding
   (done in commit 19a606d7361e73ff2f5e0b240c2adb07b35e4273)
+* Add functions that assume valid UTF-8 when inserting strings into Jansson data structures
+  (done in commit dd2fe1ebe80fa9a95265fbcd20b6ffdfdc30d469)
 
+* Add functions for testing the equality of two JSON values
+* Add functions for copying JSON values, as discussed in two last messages of "this mailing list thread":http://groups.google.com/group/jansson-users/browse_frm/thread/530f0c1ece1723f2
 * Documentation: Add chapter "What's New" that documents changes between versions (the information is already in the CHANGES file)
 * Documentation: Add section "Unicode" or similar to API reference that documents the proper usage of Unicode (e.g. normalization)
-* Add functions @json_copy@, @json_deep_copy@, as discussed in two last messages of "this mailing list thread":http://groups.google.com/group/jansson-users/browse_frm/thread/530f0c1ece1723f2
 
 h2. Version 2.0
 
