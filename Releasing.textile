@@ -1,0 +1,14 @@
+Use these steps to make releases of Jansson:
+
+* Write a changelog entry. Use @git log PREV...CUR@ to view the commits.
+* Use @git grep@ to find all occurences of the old version number and replace them with the new one
+* Update libtool version-info if needed (see "Library interface versions":http://www.gnu.org/software/libtool/manual/libtool.html#Versioning in Libtool manual)
+* Clean the source tree: @git clean -d -x -f@
+* Bootstrap autotools: @autoreconf -i@
+* Configure: @./configure@
+* Run distchek: @make VALGRIND=1 distcheck@
+* Commit: @git commit -a -m "jansson X.Y.Z"@
+* Create a tag: @git tag -s vX.Y.Z@ with comment @jansson X.Y.Z@
+* Push: @git push origin <branch> tag vX.Y.Z@ (replace @<branch>@ with @master@ or the branch name)
+
+(TODO: Make .tar.bz2, sign the source code tarballs, make documentation tarballs)
