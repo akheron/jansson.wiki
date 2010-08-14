@@ -8,10 +8,10 @@ Git branch: "master":http://github.com/akheron/jansson/commits/master
 
 * -Merge "janssonxx":http://github.com/elanthis/janssonxx, the C++ wrapper-
    (merged in 3dd29366b8f4c6809c7e654bfc9aa0bd0070febf, removed in 1347686dbf7c06e03d6a3d5c8999315cc7158af3)
-* -Add API required by janssonxx-:
+* Add API required by janssonxx:
 ** @json_object_iter_at(object, key)@: return an iterator pointing to a specific key in an object
 ** @json_object_iter_set(iter, value)@: replace the value that an iterator points to
-** Custom load/dump that take callbacks to read/write data
+** -Custom load/dump that take callbacks to read/write data-
 * -Add a function to encode any JSON value (not just array or object) (decode too?)-
 * Preserve addition order of object keys when dumping (e.g. @JSON_PRESERVER_ORDER@ encoding flag). Discussed "here":http://groups.google.com/group/jansson-users/browse_frm/thread/6a60992d60125953.
   (done in commit f18ef5144a77ebdbe7285711884b217b86e2c3b6)
