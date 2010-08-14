@@ -1,6 +1,6 @@
-Welcome to the Jansson wiki!
+Welcome to the Jansson wiki! This wiki is used for documenting the development of Jansson.
 
-Jansson's webpage is at "http://www.digip.org/jansson/":http://www.digip.org/jansson/.
-The documentation is at "http://www.digip.org/jansson/doc/":http://www.digip.org/jansson/doc/.
+For those not interested in development, Jansson's webpage is at "http://www.digip.org/jansson/":http://www.digip.org/jansson/ and user documentation is at "http://www.digip.org/jansson/doc/":http://www.digip.org/jansson/doc/.
 
+Pages:
 [[Developer Documentation]]
