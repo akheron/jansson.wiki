@@ -1,6 +1,12 @@
 See [[Versioning Policy]] on how additions and changes to API can be targeted to versions.
 
-h2. Version 2.0 (in development)
+h2. Version 2.1 (in development)
+
+* No planned features
+
+h2. Version 2.0 (maintained)
+
+Git branch: "1.3":https://github.com/akheron/jansson/commits/2.0
 
 * Unify the usage of unsigned int/unsigned long/whatever in API
   (done in commit 68f2861e92e08eb5e2af51c026981bc1e990e1eb)
@@ -8,7 +14,7 @@ h2. Version 2.0 (in development)
    (done in commits 014c49c28570eddeb482f8580a88d48b491d15b0, ffbab6fedd86ee1a0c7884d62fa7233ce9d745d2 and b76c69de1b26b589551879d80ae582a5a3506cc0)
 * All things that are required to stabilize the API so that it can remain backwards compatible for the distant future
 
-h2. Version 1.3 (maintained)
+h2. Version 1.3 (not maintained)
 
 Git branch: "1.3":http://github.com/akheron/jansson/commits/1.3
 
