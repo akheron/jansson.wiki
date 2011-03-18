@@ -12,6 +12,8 @@ Git branch: "1.3":https://github.com/akheron/jansson/commits/2.0
   (done in commit 68f2861e92e08eb5e2af51c026981bc1e990e1eb)
 * Change the underlying type of @JSON_INTEGER@ to long long or long, based on what is available (discussed "here":http://groups.google.com/group/jansson-users/browse_frm/thread/c5a308fa670fc275 and "here":http://groups.google.com/group/jansson-users/browse_thread/thread/c18e6f0ee921fddf)
    (done in commits 014c49c28570eddeb482f8580a88d48b491d15b0, ffbab6fedd86ee1a0c7884d62fa7233ce9d745d2 and b76c69de1b26b589551879d80ae582a5a3506cc0)
+* Refactor and simplify the UTF-8 input layer, keep track the line where an UTF-8 decoding error occurs
+  (done in commit 5df7b7939794abc9e8a826919d84d27385a6679d)
 * All things that are required to stabilize the API so that it can remain backwards compatible for the distant future
 
 h2. Version 1.3 (not maintained)
@@ -66,11 +68,10 @@ For 1.2:
 
 h2. Untargeted features
 
-These will probably be implemented at some point.
+These might be implemented at some point. See also the "issue tracker":https://github.com/akheron/jansson/issues.
 
 * configure flag @--without-unicode@ that builds the library in an ASCII-only mode, i.e. everything in the API that now accepts/requires/outputs UTF-8 would accept/require/output ASCII. This could make the library smaller and probably faster for those users who do not require Unicode support.
-* Refactor and simplify the UTF-8 input layer, keep track the line where an UTF-8 decoding error occurs
-* Incremental parser that doesn't require all the input available when the parsing begins, i.e. the user could feed the parser with input data as soon as it is available. This would require a major refactorization of the parser and the lexer.
+* Incremental parser that doesn't require all the input available when the parsing begins, i.e. the user could feed the parser with input data as soon as it is available. This would require a major refactorization of the parser and the lexer, and is probably not worth it.
 * Enhance checks for validity of @double@ values (e.g. the argument for @json_real()@ with @isnormal()@). This requires support from the stdlib or C99.
 * Support for encoding and decoding JSON texts in UTF-16 and UTF-32
 * Documentation: Add section "Unicode" or similar to API reference that documents the proper usage of Unicode (e.g. normalization)
