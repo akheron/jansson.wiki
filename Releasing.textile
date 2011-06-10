@@ -7,12 +7,13 @@ Use these steps to make releases of Jansson:
 * Bootstrap autotools: @autoreconf -i@
 * Configure: @./configure@
 * Run distchek: @make VALGRIND=1 distcheck@
-* Commit: @git commit -a -m "jansson X.Y.Z"@
-* Create a tag: @git tag -s -m "jansson X.Y.Z" vX.Y.Z@
+* Let: @v=X.Y.Z@
+* Commit: @git commit -a -m "jansson $v"@
+* Create a tag: @git tag -s -m "jansson $v" v$v@
 * Make a tar.bz2 tarball: @make dist-bzip2@
-* Sign the source tarballs: @for s in gz bz2; do gpg --detach-sign --armor jansson-X.Y.Z.tar.$s; done@
-* Push: @git push origin <branch> tag vX.Y.Z@ (replace @<branch>@ with @master@ or the branch name)
+* Sign the source tarballs: @for s in gz bz2; do gpg --detach-sign --armor jansson-$v.tar.$s; done@
+* Push: @git push origin <branch> tag v$v@ (replace @<branch>@ with @master@ or the branch name)
 * Build the documentation: @make html@
-* Rename doc directory: @cd doc/_build; mv html jansson-X.Y.Z-doc@
-* Make documentation tarballs: @tar czf jansson-X.Y.Z-doc{.tar.gz,}; tar cjf jansson-X.Y.Z-doc{.tar.bz2,}@
-* Sign the tarballs: @for s in gz bz2; do gpg --detach-sign --armor jansson-X.Y.Z-doc.tar.$s; done@
+* Rename doc directory: @cd doc/_build; mv html jansson-$v-doc@
+* Make documentation tarballs: @tar czf jansson-$v-doc{.tar.gz,}; tar cjf jansson-$v-doc{.tar.bz2,}@
+* Sign the tarballs: @for s in gz bz2; do gpg --detach-sign --armor jansson-$v-doc.tar.$s; done@
