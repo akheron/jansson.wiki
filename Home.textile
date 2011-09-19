@@ -9,5 +9,5 @@ Pages:
 * [[Versioning Policy]] -- How to select a version number for a release
 * [[Releasing]] -- How to make releases of Jansson
 
-Unmaintained:
-* [[Roadmap]] -- The future of Jansson. Nowadays, the "issue tracker":https://github.com/akheron/jansson/issues is used
+Old:
+* [[Roadmap]] -- The future of Jansson (the "issue tracker":https://github.com/akheron/jansson/issues is used nowadys)
