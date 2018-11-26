@@ -14,7 +14,5 @@ Use these steps to make releases of Jansson:
 * Make a tar.bz2 tarball: @make dist-bzip2@
 * Sign the source tarballs: @for s in gz bz2; do gpg --detach-sign --armor jansson-$v.tar.$s; done@
 * Push: @git push origin <branch> tag v$v@ (replace @<branch>@ with @master@ or the branch name)
-* Build the documentation: @make html@
-* Rename doc directory: @cd doc/_build; mv html jansson-$v-doc@
-* Make documentation tarballs: @tar czf jansson-$v-doc{.tar.gz,}; tar cjf jansson-$v-doc{.tar.bz2,}@
-* Sign the tarballs: @for s in gz bz2; do gpg --detach-sign --armor jansson-$v-doc.tar.$s; done@
+* Upload tarballs and signatures to digip.org, modify the Jansson page links
+* Write a release email to jansson-users mailing list
