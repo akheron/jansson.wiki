@@ -2,7 +2,7 @@ Use these steps to make releases of Jansson:
 
 * Write a changelog entry. Use @git log PREV...CUR@ to view the commits.
 * Use @git grep@ to find all occurences of the old version number and replace them with the new one
-* Update libtool version-info if needed (see "Library interface versions":http://www.gnu.org/software/libtool/manual/libtool.html#Versioning in Libtool manual), it's set in `src/Makefile.am`.
+* Update libtool version-info if needed (see "Library interface versions":http://www.gnu.org/software/libtool/manual/libtool.html#Versioning in Libtool manual), it's set in @src/Makefile.am@
 * Update JANSSON_VERSION and JANSSON_SOVERSION in CMakeLists.txt.
 * Clean the source tree: @git clean -d -x -f@
 * Bootstrap autotools: @autoreconf -i@
